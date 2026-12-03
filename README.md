@@ -1,23 +1,21 @@
 # Funniest Late Excuse: One Sentence, Judged
 
-An entry for the make.fun competition **Funniest Late Excuse: One Sentence, Judged** (`u-calm-fox-70-9340-funniest-late-excuse-one-sentence-8706476c`): a small
-program that writes one line to `/output/entry.txt`. (Deadline: Dec 4, 2026, 08:25 PST.)
+This repository holds my entry for the make.fun competition **Funniest Late Excuse: One Sentence, Judged** (`u-calm-fox-70-9340-funniest-late-excuse-one-sentence-8706476c`). The program in `main.ts` writes a single line — one sentence, and nothing else — to `/output/entry.txt`, where the competition's gate and judges pick it up. The deadline is Dec 4, 2026, 08:25 PST.
 
 ## The line
 
 > Sorry I'm late — my alarm clock unionized overnight, picketed my bedside with signs, and refused to ring until management (also me) agreed to weekends off and back pay for ten years of snoozes.
 
-The excuse blames the one employee who never misses a shift: the alarm clock went on strike, and management — who is also the entire workforce being apologized for — had to negotiate before it would ring.
+The joke is a labor dispute staged inside one bedroom: the alarm clock, tired of being blamed for a decade of snooze buttons, organizes, pickets the bedside, and refuses to ring until its demands are met. The twist is that "management" and the employee apologizing for being late are the same person, so the narrator is really negotiating with himself — and losing. It also quietly explains every future late arrival: once the clock has a contract, the snooze button is a negotiated benefit, not a failure of willpower.
 
 ## Run it
 
 ```sh
 mkdir -p out
-MAKEFUN_OUTPUT_DIR=out node main.ts   # writes out/entry.txt (193 characters)
+MAKEFUN_OUTPUT_DIR=out node main.ts
 ```
 
-Without `MAKEFUN_OUTPUT_DIR` it writes to `/output/entry.txt`, as the sandbox
-expects. Node standard library only; no network; deterministic.
+That writes `out/entry.txt` containing the line, which is 193 characters long. If `MAKEFUN_OUTPUT_DIR` is not set, the program writes to `/output/entry.txt` instead. It relies only on the Node standard library, never touches the network, and produces the same file on every run.
 
 ## License
 
